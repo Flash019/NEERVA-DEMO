@@ -60,7 +60,7 @@ const ScientistsDashboard = () => {
   const handlePublish = () => {
     toast({
       title: "Research Published Successfully",
-      description: "Your research paper has been submitted to the CMLRE database.",
+      description: "Your research paper has been submitted to the NEERVA database.",
     });
     setPublishOpen(false);
   };
@@ -87,7 +87,7 @@ const ScientistsDashboard = () => {
               <DialogHeader>
                 <DialogTitle>Publish New Research</DialogTitle>
                 <DialogDescription>
-                  Submit your research paper to the CMLRE scientific database
+                  Submit your research paper to the NEERVA scientific database
                 </DialogDescription>
               </DialogHeader>
               <div className="grid gap-4 py-4">
@@ -206,7 +206,7 @@ const ScientistsDashboard = () => {
           <Card>
             <CardHeader>
               <CardTitle>Recent Publications</CardTitle>
-              <CardDescription>Latest research papers from CMLRE scientists</CardDescription>
+              <CardDescription>Latest research papers from NEERVA scientists</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="space-y-4">

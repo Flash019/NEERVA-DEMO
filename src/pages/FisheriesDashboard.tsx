@@ -43,7 +43,7 @@ const FisheriesDashboard = () => {
 
         <div className="grid gap-6 lg:grid-cols-3 mb-8">
           <Card className="lg:col-span-2">
-            <OceanHeatMap title="Fish Population Heat Map" type="fish" />
+            <OceanHeatMap title="AI Predicted Fish Population Heat Map" type="fish" />
           </Card>
           
           <div className="space-y-6">

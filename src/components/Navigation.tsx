@@ -22,11 +22,14 @@ const Navigation = () => {
               <Waves className="w-6 h-6 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="font-bold text-xl text-foreground">CMLRE</h1>
-              <p className="text-xs text-muted-foreground">Marine Living Resources</p>
+              <h1 className="font-bold text-xl text-foreground">NEERVA</h1>
+              <p className="text-xs text-muted-foreground">
+                AI-Driven Unified Data Platform for Oceanographic, Fisheries,
+                and Molecular Biodiversity Insights
+              </p>
             </div>
           </Link>
-          
+
           <div className="flex items-center space-x-1">
             {navItems.map(({ path, label, icon: Icon }) => (
               <Button
