@@ -26,7 +26,8 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
-					foreground: 'hsl(var(--primary-foreground))'
+					foreground: 'hsl(var(--primary-foreground))',
+					glow: 'hsl(var(--primary-glow))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
@@ -51,6 +52,22 @@ export default {
 				card: {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
+				},
+				ocean: {
+					deep: 'hsl(var(--ocean-deep))',
+					medium: 'hsl(var(--ocean-medium))',
+					light: 'hsl(var(--ocean-light))',
+					surface: 'hsl(var(--ocean-surface))'
+				},
+				fish: {
+					high: 'hsl(var(--fish-high))',
+					medium: 'hsl(var(--fish-medium))',
+					low: 'hsl(var(--fish-low))'
+				},
+				alert: {
+					danger: 'hsl(var(--alert-danger))',
+					warning: 'hsl(var(--alert-warning))',
+					info: 'hsl(var(--alert-info))'
 				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
