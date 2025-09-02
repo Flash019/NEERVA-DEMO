@@ -123,14 +123,14 @@ const FisheriesDashboard = () => {
                       <h4 className="font-semibold">{zone.zone}</h4>
                       <p className="text-sm text-muted-foreground">{zone.coordinates}</p>
                     </div>
-                    <div className="flex gap-2">
-                      <Badge variant={zone.status === "Optimal" ? "default" : zone.status === "Good" ? "secondary" : "outline"}>
-                        {zone.status}
-                      </Badge>
-                      <Badge variant={zone.fishCount === "High" ? "default" : zone.fishCount === "Medium" ? "secondary" : "outline"}>
-                        {zone.fishCount} Fish
-                      </Badge>
-                    </div>
+                  <div className="flex gap-2">
+                    <Badge variant={zone.status === "Optimal" ? "success" : zone.status === "Good" ? "info" : "outline"}>
+                      {zone.status}
+                    </Badge>
+                    <Badge variant={zone.fishCount === "High" ? "success" : zone.fishCount === "Medium" ? "warning" : "outline"}>
+                      {zone.fishCount} Fish
+                    </Badge>
+                  </div>
                   </div>
                 ))}
               </div>

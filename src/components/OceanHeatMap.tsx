@@ -140,14 +140,14 @@ const OceanHeatMap = ({ title, type, showAlerts = false }: HeatMapProps) => {
                       <div className="space-y-2">
                         <h4 className="font-semibold text-white">{zone.name}</h4>
                         <div className="flex flex-wrap gap-2 text-sm">
-                          <Badge variant="secondary" className="bg-white/20 text-white border-white/30">
+                          <Badge variant="info" className="bg-white/20 text-white border-white/30">
                             Temp: {zone.temp}°C
                           </Badge>
-                          <Badge variant={zone.fishDensity === "High" ? "default" : "outline"}>
+                          <Badge variant={zone.fishDensity === "High" ? "success" : zone.fishDensity === "Medium" ? "warning" : "outline"}>
                             Fish: {zone.fishDensity}
                           </Badge>
                           {zone.alert && (
-                            <Badge variant="destructive">
+                            <Badge variant="destructive" className="text-white">
                               {zone.alert}
                             </Badge>
                           )}

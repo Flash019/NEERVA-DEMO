@@ -123,6 +123,22 @@ All colors MUST be HSL.
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
+    
+    /* Ocean-specific dark mode colors */
+    --ocean-deep: 220 85% 8%;
+    --ocean-medium: 210 75% 20%;
+    --ocean-light: 195 60% 35%;
+    --ocean-surface: 180 40% 50%;
+    
+    /* Fish population zones - dark mode */
+    --fish-high: 45 95% 40%;
+    --fish-medium: 35 85% 50%;
+    --fish-low: 15 75% 55%;
+    
+    /* Alert colors - dark mode */
+    --alert-danger: 0 85% 45%;
+    --alert-warning: 35 90% 45%;
+    --alert-info: 210 85% 45%;
   }
 }
 
